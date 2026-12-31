@@ -25,6 +25,7 @@ test('API 1: Get All Products List', async ({ request }, testInfo) => {
     await utilmethods.schemaCheck(req.responseJson, getSchema)
     utils.statusLog(testInfo.status, "Schema")
     console.log("\n")
+    console.log("git check")
 });
 
 test('API 2: POST To All Products List', async ({ request }, testInfo) => {
