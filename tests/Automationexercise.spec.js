@@ -26,7 +26,7 @@ test('API 1: Get All Products List', async ({ request }, testInfo) => {
     utils.statusLog(testInfo.status, "Schema")
     console.log("\n")
     console.log("git check")
-    console.log("gti check 2")
+    console.log("gti check 3")
 });
 
 test('API 2: POST To All Products List', async ({ request }, testInfo) => {
