@@ -1,0 +1,63 @@
+{
+    "properties": {
+        "products": {
+            "items": {
+                "properties": {
+                    "brand": {
+                        "type": "string"
+                    },
+                    "category": {
+                        "properties": {
+                            "category": {
+                                "type": "string"
+                            },
+                            "usertype": {
+                                "properties": {
+                                    "usertype": {
+                                        "type": "string"
+                                    }
+                                },
+                                "required": [
+                                    "usertype"
+                                ],
+                                "type": "object"
+                            }
+                        },
+                        "required": [
+                            "usertype",
+                            "category"
+                        ],
+                        "type": "object"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "price": {
+                        "type": "string"
+                    }
+                    
+                },
+                "required": [
+                    "id",
+                    "name",
+                    "price",
+                    "brand",
+                    "category"
+                ],
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "responseCode": {
+            "type": "integer"
+        }
+    },
+    "required": [
+        "responseCode",
+        "products"
+    ],
+    "type": "object"
+}
